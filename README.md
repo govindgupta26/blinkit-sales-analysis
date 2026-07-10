@@ -135,14 +135,7 @@ Users can filter dashboard by:
 
 # 📷 Dashboard Preview
 
-> Save your dashboard screenshot as **Dashboard.png** and place it inside this repository.
-
-```markdown
 ![Blinkit Dashboard](Dashboard.png)
-```
-
----
-
 # 📁 Repository Structure
 
 ```
